@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website">
+  <title>Tagan Boggaalaa | Personal Portfolio</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">Tagan Boggaalaa <span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li><li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Tagan Boggaalaa</h1>
+        <h2>IT Professional <span>&amp; Web Developer</span></h2>
+        <p class="intro">I build useful digital experiences, solve technical problems, and help people make technology work for them.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">View my work</a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="socials">
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="mailto:you@example.com">Email</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative profile initials">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="profile-circle"><span>YN</span></div>
+        <div class="floating-tag tag-top">Problem solver</div>
+        <div class="floating-tag tag-bottom">Always learning</div>
+      </div>
+    </section>
+
+    <section class="section alt" id="about">
+      <div class="container narrow">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2 class="section-title">About me</h2>
+        <p class="section-lead">I am a motivated technology professional interested in web development, networking, system administration, and building practical solutions.</p>
+        <p>Use this section to introduce yourself in your own words. Share your background, the kind of work you enjoy, and what you can help clients or employers achieve. Keep it honest and specific.</p>
+        <div class="facts">
+          <div><strong>Location</strong><span>Adama, Ethiopia</span></div>
+          <div><strong>Focus</strong><span>IT &amp; Web Development</span></div>
+          <div><strong>Availability</strong><span>Open to opportunities</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <p class="eyebrow">WHAT I DO</p>
+      <h2 class="section-title">Skills &amp; services</h2>
+      <div class="cards">
+        <article class="card"><div class="card-icon">⌘</div><h3>Web Development</h3><p>Responsive websites, frontend interfaces, and practical web applications.</p></article>
+        <article class="card"><div class="card-icon">▤</div><h3>IT Support</h3><p>Troubleshooting, user support, Windows setup, and system maintenance.</p></article>
+        <article class="card"><div class="card-icon">⌁</div><h3>Networking</h3><p>Network configuration, basic switching, VLAN concepts, and connectivity support.</p></article>
+        <article class="card"><div class="card-icon">◫</div><h3>System Administration</h3><p>Linux and Windows administration, access management, and monitoring basics.</p></article>
+      </div>
+    </section>
+
+    <section class="section alt" id="projects">
+      <div class="container">
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2 class="section-title">Projects</h2>
+        <p class="section-lead">Replace these examples with your real projects, screenshots, and links.</p>
+        <div class="project-grid">
+          <article class="project"><div class="project-visual visual-one">01</div><div class="project-body"><p class="project-type">WEB APPLICATION</p><h3>Management System</h3><p>A sample dashboard concept for managing records, users, and operational information.</p><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Python</span></div></article>
+          <article class="project"><div class="project-visual visual-two">02</div><div class="project-body"><p class="project-type">NETWORKING</p><h3>Network Lab</h3><p>A learning project documenting network setup, IP addressing, and VLAN configuration.</p><span class="chip">Networking</span><span class="chip">Linux</span></div></article>
+          <article class="project"><div class="project-visual visual-three">03</div><div class="project-body"><p class="project-type">PORTFOLIO</p><h3>Personal Website</h3><p>A responsive portfolio to present skills, experience, and contact information.</p><span class="chip">JavaScript</span><span class="chip">Responsive</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2 class="section-title">Have a project in mind?</h2>
+      <p class="section-lead">I would be happy to hear about your opportunity or project.</p>
+      <div class="contact-panel">
+        <div><span class="contact-label">EMAIL</span><a href="mailto:you@example.com">you@example.com</a></div>
+        <div><span class="contact-label">PHONE</span><a href="tel:+000000000000">+000 000 000 000</a></div>
+        <a class="button primary" href="mailto:you@example.com?subject=Hello">Send me an email</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><span>© <span id="year"></span> Your Name. All rights reserved.</span><a href="#home">Back to top ↑</a></div></footer>
+  <script src="assets/script.js"></script>
+</body>
+</html>
